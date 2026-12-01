@@ -5,13 +5,19 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
-## [Unreleased](https://github.com/jeffersongoncalves/filament-faq/commits/3.x/compare/3.1.0...3.x)
+## [Unreleased](https://github.com/jeffersongoncalves/filament-faq/commits/3.x/compare/3.1.1...3.x)
 
 ### Added
 
 - `FilamentFaqPlugin` with `CategoryResource` and `FaqResource` for Filament v5.
 - Translatable `name`/`question`/`answer` fields via `jeffersongoncalves/filament-translatable`.
 - Config-based resource overrides (`filament-faq.resources.category` / `.faq`) and navigation group.
+
+## [3.1.1](https://github.com/jeffersongoncalves/filament-faq/commits/3.x/compare/3.1.0...3.1.1) - 2026-12-01
+
+### Fixed
+
+- Filament's `TextInput` now validates `string`: the slug generated from the name is a plain string (`Str::slug()` instead of a `Stringable`), and the verify action prefills `subject_id` as a string. Editing records / verifying requests no longer fails validation.
 
 ## [3.1.0](https://github.com/jeffersongoncalves/filament-faq/commits/3.x/compare/3.0.0...3.1.0) - 2026-09-23
 
