@@ -27,7 +27,6 @@ use JeffersonGoncalves\PestPluginDatabaseMigrations\LoadsPackageMigrations;
 use Livewire\LivewireServiceProvider;
 use Livewire\Mechanisms\DataStore;
 use Orchestra\Testbench\TestCase as BaseTestCase;
-use RyanChandler\BladeCaptureDirective\BladeCaptureDirectiveServiceProvider;
 
 abstract class TestCase extends BaseTestCase
 {
@@ -56,7 +55,6 @@ abstract class TestCase extends BaseTestCase
             LivewireServiceProvider::class,
             BladeIconsServiceProvider::class,
             BladeHeroiconsServiceProvider::class,
-            BladeCaptureDirectiveServiceProvider::class,
             SupportServiceProvider::class,
             FilamentServiceProvider::class,
             FormsServiceProvider::class,
